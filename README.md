@@ -2,6 +2,8 @@
 
 **Task:** read a clause from a commercial contract and predict which of 100 clause types it is (Governing Laws, Indemnifications, Confidentiality and so on).
 
+**Why it matters:** reviewing contracts means finding and labelling clauses by hand, which takes lawyers hours. This model sorts each clause into one of 100 types automatically (test macro F1 0.82, accuracy 0.87), so a reviewer can go straight to the clauses that matter, such as indemnities or governing law. It also showed that most errors come from near-duplicate labels in the data, which tells a team where cleaning the labels would help most.
+
 **Data:** the LEDGAR subset of [LexGLUE](https://huggingface.co/datasets/coastalcph/lex_glue): 80,000 clauses from SEC filings.
 **Tools:** Python, spaCy, scikit-learn, MLflow (experiment tracking), SHAP (explaining predictions).
 
